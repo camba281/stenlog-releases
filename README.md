@@ -1,8 +1,8 @@
-# Voxlume — releases
+# StenLog — releases
 
 *Every voice, brought to light.*
 
-Public release notes and version info for **Voxlume** (formerly Audio Transcriber), a desktop app that turns
+Public release notes and version info for **StenLog** (formerly Audio Transcriber), a desktop app that turns
 recordings into speaker-labeled transcripts with AI summaries.
 
 Installed copies of the app read [`latest.json`](latest.json) once a day to tell users when a new version is
